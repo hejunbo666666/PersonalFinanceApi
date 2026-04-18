@@ -1,0 +1,636 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>PersonalFinanceApi.Application</name>
+    </assembly>
+    <members>
+        <member name="T:PersonalFinanceApi.Application.Examples.RepositoryExampleService">
+            <summary>
+            仓储方法使用示例服务
+            展示如何在 Furion 框架中使用 SqlSugar 的仓储方法
+            参考文档：https://furion.net/docs/sqlsugar
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.#ctor(PersonalFinanceApi.Core.Repository.Repository{PersonalFinanceApi.Core.Model.User})">
+            <summary>
+            构造函数 - 通过依赖注入获取仓储实例
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.GetUserById(System.String)">
+            <summary>
+            根据ID查询
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.GetUserSingle(System.String)">
+            <summary>
+            查询单条记录（结果集不能超过1，不然会提示错误）
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.GetUserFirst(System.String)">
+            <summary>
+            查询第一条记录
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.GetAllUsers">
+            <summary>
+            查询所有
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.GetUsersById(System.String)">
+            <summary>
+            根据条件查询
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.GetUsersPaged(System.String,System.Int32,System.Int32)">
+            <summary>
+            分页查询
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.GetUsersPagedWithOrder(System.String,System.Int32,System.Int32)">
+            <summary>
+            分页查询（带排序）
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.GetUsersByQueryable(System.String)">
+            <summary>
+            使用 AsQueryable 进行复杂查询
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.InsertUser(PersonalFinanceApi.Core.Model.User)">
+            <summary>
+            插入单条数据
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.InsertUsers(System.Collections.Generic.List{PersonalFinanceApi.Core.Model.User})">
+            <summary>
+            批量插入数据
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.InsertUserReturnId(PersonalFinanceApi.Core.Model.User)">
+            <summary>
+            插入并返回自增ID
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.InsertUserByAsInsertable(PersonalFinanceApi.Core.Model.User)">
+            <summary>
+            使用 AsInsertable 插入
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.DeleteUser(PersonalFinanceApi.Core.Model.User)">
+            <summary>
+            删除实体
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.DeleteUserById(System.String)">
+            <summary>
+            根据ID删除
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.DeleteUsersByIds(System.Int32[])">
+            <summary>
+            根据多个ID删除
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.DeleteUserByCondition(System.String)">
+            <summary>
+            根据条件删除
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.DeleteUserByAsDeleteable(System.String)">
+            <summary>
+            使用 AsDeleteable 删除
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.UpdateUser(PersonalFinanceApi.Core.Model.User)">
+            <summary>
+            更新实体
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.UpdateUsers(System.Collections.Generic.List{PersonalFinanceApi.Core.Model.User})">
+            <summary>
+            批量更新实体
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.UpdateUserName(System.String,System.String)">
+            <summary>
+            根据条件更新指定字段
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.UpdateUserByAsUpdateable(PersonalFinanceApi.Core.Model.User)">
+            <summary>
+            使用 AsUpdateable 更新（只更新指定列）
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.GetUsersByAsSugarClient">
+            <summary>
+            获取完整的 db 对象（用于复杂操作）
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.RepositoryExampleService.SwitchRepositoryExample">
+            <summary>
+            切换仓储（支持多租户和扩展方法）
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.Examples.SqlSugarExampleService">
+            <summary>
+            SqlSugar 使用示例服务
+            展示如何在 Furion 框架中使用 SqlSugar 进行数据库操作
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.GetAllUsers">
+            <summary>
+            查询所有数据
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.GetUserById(System.String)">
+            <summary>
+            根据ID查询单条数据
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.GetUsersByName(System.String)">
+            <summary>
+            条件查询
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.GetUsersPaged(System.Int32,System.Int32)">
+            <summary>
+            分页查询
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.GetUsersOrdered">
+            <summary>
+            排序查询
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.GetUserByIdOrNull(System.String)">
+            <summary>
+            查询单条数据（如果不存在返回null）
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.UserExists(System.String)">
+            <summary>
+            判断数据是否存在
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.GetUserCount">
+            <summary>
+            统计数量
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.InsertUser(PersonalFinanceApi.Core.Model.User)">
+            <summary>
+            插入单条数据
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.InsertUsers(System.Collections.Generic.List{PersonalFinanceApi.Core.Model.User})">
+            <summary>
+            批量插入数据
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.InsertUserReturnEntity(PersonalFinanceApi.Core.Model.User)">
+            <summary>
+            插入数据并返回插入的对象（包含自增ID）
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.UpdateUser(PersonalFinanceApi.Core.Model.User)">
+            <summary>
+            更新单条数据
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.UpdateUsers(System.Collections.Generic.List{PersonalFinanceApi.Core.Model.User})">
+            <summary>
+            批量更新数据
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.UpdateUserName(System.String,System.String)">
+            <summary>
+            根据条件更新指定字段
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.DeleteUser(System.String)">
+            <summary>
+            根据ID删除数据
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.DeleteUsersByName(System.String)">
+            <summary>
+            根据条件删除数据
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.DeleteUser(PersonalFinanceApi.Core.Model.User)">
+            <summary>
+            根据实体删除数据
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.GetUsersBySql(System.String)">
+            <summary>
+            执行原生SQL查询
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.ExecuteSql(System.String,System.Object)">
+            <summary>
+            执行原生SQL（增删改）
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.Examples.SqlSugarExampleService.GetUsersByStatic">
+            <summary>
+            使用静态 DbContext.Instance 方式查询
+            这种方式不需要依赖注入，可以直接使用
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.PagedResult`1">
+            <summary>
+            通用分页返回模型
+            </summary>
+            <typeparam name="T">数据类型</typeparam>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.PagedResult`1.PageIndex">
+            <summary>
+            当前页码（从1开始）
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.PagedResult`1.PageSize">
+            <summary>
+            每页条数
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.PagedResult`1.TotalCount">
+            <summary>
+            总条数
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.PagedResult`1.TotalPages">
+            <summary>
+            总页数
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.PagedResult`1.Items">
+            <summary>
+            当前页数据
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.BudgetAppService.GetBudgets(System.Int32,System.Int32)">
+            <summary>
+            获取预算列表
+            </summary>
+            <param name="year"></param>
+            <param name="month"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.BudgetAppService.AddBudget(PersonalFinanceApi.Application.System.Dtos.AddBudgetRequest)">
+            <summary>
+            添加预算
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.BudgetAppService.UpdateBudget(PersonalFinanceApi.Application.System.Dtos.UpdateBudgetRequest)">
+            <summary>
+            更新预算
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.BudgetAppService.DeleteBudget(System.String)">
+            <summary>
+            删除预算
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.AddBudgetRequest.CategoryId">
+            <summary>null 表示总预算</summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.AddTransactionRequest.Type">
+            <summary>INCOME 或 EXPENSE</summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.AddUserCategoryRequest.Type">
+            <summary>
+            INCOME（收入）EXPENSE（支出）
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.System.Dtos.CategoryStatDto">
+            <summary>分类统计响应</summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.CategoryStatDto.Amount">
+            <summary>该分类合计金额</summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.CategoryStatDto.Count">
+            <summary>该分类交易笔数</summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.CategoryStatDto.Percentage">
+            <summary>占比（0~100）</summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.System.Dtos.CategoryStatsRequest">
+            <summary>分类占比查询请求</summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.CategoryStatsRequest.Type">
+            <summary>交易类型：INCOME / EXPENSE / null（全部）</summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.System.Dtos.ChangePasswordRequest">
+            <summary>
+            修改密码请求
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.System.Dtos.GetTransactionsRequest">
+            <summary>分页查询参数</summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.GetTransactionsRequest.Type">
+            <summary>INCOME / EXPENSE / null（全部）</summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.System.Dtos.RegisterRequest">
+            <summary>
+            用户注册请求
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.System.Dtos.RegisterResponse">
+            <summary>
+            注册响应
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.System.Dtos.TrendPointDto">
+            <summary>收支趋势 - 单个时间点数据</summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.TrendPointDto.Label">
+            <summary>X轴标签（如 "01-15"、"1月" 等）</summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.TrendRequest.Range">
+            <summary>WEEK / MONTH / QUARTER / YEAR</summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.TrendRequest.Type">
+            <summary>INCOME / EXPENSE / null（全部）</summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.System.Dtos.TrendResponse">
+            <summary>收支趋势响应</summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.TrendResponse.TotalIncome">
+            <summary>时间范围内总收入</summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.TrendResponse.TotalExpense">
+            <summary>时间范围内总支出</summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.TrendResponse.NetAmount">
+            <summary>净收入（收入 - 支出）</summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.System.Dtos.UpdateAvatarRequest">
+            <summary>
+            更新用户头像请求
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.System.Dtos.UpdateUserInfoRequest">
+            <summary>
+            更新用户基本信息请求
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.System.Dtos.UpdateUserPreferenceRequest">
+            <summary>
+            更新用户偏好设置请求
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.UserCategoriesDto.Type">
+            <summary>
+            INCOME（收入）EXPENSE（支出）
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.System.Dtos.UserDataSummaryDto">
+            <summary>
+            用户数据统计响应
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.System.Dtos.UserInfoDto">
+            <summary>
+            用户信息响应
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.UserInfoDto.Currency">
+            <summary>
+            默认货币类型
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.UserInfoDto.CurrencySymbol">
+            <summary>
+            货币符号
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Application.System.Dtos.UserInfoDto.IsDarkMode">
+            <summary>
+            是否开启暗黑模式（0-否，1-是）
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.IStatisticsService.GetTrendAsync(System.String,PersonalFinanceApi.Application.System.Dtos.TrendRequest)">
+            <summary>收支趋势</summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.IStatisticsService.GetCategoryStatsAsync(System.String,PersonalFinanceApi.Application.System.Dtos.CategoryStatsRequest)">
+            <summary>分类占比</summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.StatisticsService.GetTrendAsync(System.String,PersonalFinanceApi.Application.System.Dtos.TrendRequest)">
+            <summary>
+            收支趋势
+            </summary>
+            <param name="userId"></param>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.StatisticsService.GetCategoryStatsAsync(System.String,PersonalFinanceApi.Application.System.Dtos.CategoryStatsRequest)">
+            <summary>
+            分类占比
+            </summary>
+            <param name="userId"></param>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.TransactionService.GetYearlyBillsAsync(System.String,System.Int32)">
+            <summary>
+            获取年度账单
+            </summary>
+            <param name="userId"></param>
+            <param name="year"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.UseService.CheckLoginAsync(PersonalFinanceApi.Application.System.Dtos.LoginRequest)">
+            <summary>
+            登录
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.UseService.GetUserInfoAsync(System.String)">
+            <summary>
+            获取用户信息
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.UseService.GetUserCategoriesAsync(System.String)">
+            <summary>
+            获取用户类别管理
+            </summary>
+            <param name="userId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.UseService.AddUserCategoryAsync(System.String,PersonalFinanceApi.Application.System.Dtos.AddUserCategoryRequest)">
+            <summary>
+            新增用户类别
+            </summary>
+            <param name="userId"></param>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.UseService.UpdateUserInfoAsync(System.String,PersonalFinanceApi.Application.System.Dtos.UpdateUserInfoRequest)">
+            <summary>
+            更新用户基本信息
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.UseService.UpdateAvatarAsync(System.String,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            更新用户头像
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.UseService.UpdateUserPreferenceAsync(System.String,PersonalFinanceApi.Application.System.Dtos.UpdateUserPreferenceRequest)">
+            <summary>
+            更新用户偏好设置
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.UseService.ChangePasswordAsync(System.String,PersonalFinanceApi.Application.System.Dtos.ChangePasswordRequest)">
+            <summary>
+            修改密码
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.UseService.GetUserDataSummaryAsync(System.String)">
+            <summary>
+            获取用户数据统计
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.UseService.RegisterAsync(PersonalFinanceApi.Application.System.Dtos.RegisterRequest)">
+            <summary>
+            注册
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.Services.UseService.CreateDefaultCategoriesAsync(System.String)">
+            <summary>
+            为新用户创建默认类别
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.StatisticsAppService.GetTrend(PersonalFinanceApi.Application.System.Dtos.TrendRequest)">
+            <summary>收支趋势</summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.StatisticsAppService.GetCategoryStats(PersonalFinanceApi.Application.System.Dtos.CategoryStatsRequest)">
+            <summary>分类占比</summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.TransactionAppService.GetYearlyBills(System.Int32)">
+            <summary>
+            获取年度账单
+            </summary>
+            <param name="year"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.TransactionAppService.GetTransactions(PersonalFinanceApi.Application.System.Dtos.GetTransactionsRequest)">
+            <summary>
+            获取交易记录
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.TransactionAppService.AddTransaction(PersonalFinanceApi.Application.System.Dtos.AddTransactionRequest)">
+            <summary>
+            添加交易记录
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.TransactionAppService.UpdateTransaction(PersonalFinanceApi.Application.System.Dtos.UpdateTransactionRequest)">
+            <summary>
+            更新交易记录
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.TransactionAppService.DeleteTransaction(System.String)">
+            <summary>
+            删除交易记录
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.UserAppService.Login(PersonalFinanceApi.Application.System.Dtos.LoginRequest)">
+            <summary>
+             登录
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.UserAppService.Register(PersonalFinanceApi.Application.System.Dtos.RegisterRequest)">
+            <summary>
+            用户注册
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.UserAppService.GetUserInfo">
+            <summary>
+            获取用户信息
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.UserAppService.GetUserCategoriesAsync">
+            <summary>
+            获取用户类别
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.UserAppService.AddUserCategoryAsync(PersonalFinanceApi.Application.System.Dtos.AddUserCategoryRequest)">
+            <summary>
+            新增用户类别
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.UserAppService.UpdateUserInfo(PersonalFinanceApi.Application.System.Dtos.UpdateUserInfoRequest)">
+            <summary>
+            更新用户基本信息
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.UserAppService.UpdateAvatar(Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            更新用户头像
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.UserAppService.UpdateUserPreference(PersonalFinanceApi.Application.System.Dtos.UpdateUserPreferenceRequest)">
+            <summary>
+            更新用户偏好设置
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.UserAppService.ChangePassword(PersonalFinanceApi.Application.System.Dtos.ChangePasswordRequest)">
+            <summary>
+            修改密码
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.System.UserAppService.GetUserDataSummary">
+            <summary>
+            获取用户数据统计
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.SystemService">
+            <summary>
+            系统服务实现类
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.SystemService.GetDescription">
+            <summary>
+            获取用户列表
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.SystemService.GetUsersByStatic">
+            <summary>
+            获取用户列表（使用静态 DbContext 方式）
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:PersonalFinanceApi.Application.SystemAppService">
+            <summary>
+            系统服务接口
+            </summary>
+        </member>
+        <member name="M:PersonalFinanceApi.Application.SystemAppService.GetDescription">
+            <summary>
+            获取系统描述
+            </summary>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

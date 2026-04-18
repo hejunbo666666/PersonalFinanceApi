@@ -1,0 +1,171 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>PersonalFinanceApi.Core</name>
+    </assembly>
+    <members>
+        <member name="T:PersonalFinanceApi.Core.DbContext">
+            <summary>
+            数据库上下文对象
+            </summary>
+        </member>
+        <member name="F:PersonalFinanceApi.Core.DbContext.Instance">
+            <summary>
+            SqlSugar 数据库实例
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Core.Enums.AvatarType">
+            <summary>
+            头像类型枚举
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Core.Enums.TransactionType">
+            <summary>
+            交易类型枚举
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Core.Model.Budget">
+            <summary>
+            预算表
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Budget.UserId">
+            <summary>
+            所属用户ID
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Budget.CategoryId">
+            <summary>
+            所属类别ID（NULL表示总预算）
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Budget.Amount">
+            <summary>
+            预算金额
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Budget.Spent">
+            <summary>
+            已支出金额
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Budget.Month">
+            <summary>
+            预算月份（1-12）
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Budget.Year">
+            <summary>
+            预算年份
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Budget.CreatedAt">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Budget.UpdatedAt">
+            <summary>
+            更新时间
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Core.Model.Category">
+            <summary>
+            类别表
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Category.Name">
+            <summary>
+            类别名称
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Category.Type">
+            <summary>
+            类别类型（收入/支出）
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Category.Icon">
+            <summary>
+            类别图
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Category.IsSystem">
+            <summary>
+            是否系统默认类别（0-否，1-是）
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Category.SortOrder">
+            <summary>
+            排序序号
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Core.Model.Transaction">
+            <summary>
+            交易记录表
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Transaction.UserId">
+            <summary>
+            所属用户ID
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Transaction.CategoryId">
+            <summary>
+            所属类别ID
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Transaction.Amount">
+            <summary>
+            交易金额
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Transaction.Type">
+            <summary>
+            交易类型（收入/支出）
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Transaction.TransactionDate">
+            <summary>
+            交易发生时间
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Transaction.Description">
+            <summary>
+            交易描述
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Transaction.Note">
+            <summary>
+            交易备注（长文本）
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Transaction.CreatedAt">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="P:PersonalFinanceApi.Core.Model.Transaction.UpdatedAt">
+            <summary>
+            更新时间
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Core.Model.User">
+            <summary>
+            用户信息表
+            </summary>
+        </member>
+        <member name="T:PersonalFinanceApi.Core.Repository.Repository`1">
+            <summary>
+            仓储基类 - 继承 SimpleClient，提供仓储方法
+            参考：https://furion.net/docs/sqlsugar
+            </summary>
+            <typeparam name="T">实体类型</typeparam>
+        </member>
+        <member name="M:PersonalFinanceApi.Core.Repository.Repository`1.#ctor(SqlSugar.ISqlSugarClient)">
+            <summary>
+            构造函数
+            </summary>
+            <param name="context">SqlSugar 客户端，默认值为 null（不能少）</param>
+        </member>
+    </members>
+</doc>

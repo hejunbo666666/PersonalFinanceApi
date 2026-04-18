@@ -1,0 +1,279 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Web.Entry\\PersonalFinanceApi.Web.Entry.csproj": {}
+  },
+  "projects": {
+    "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Application\\PersonalFinanceApi.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Application\\PersonalFinanceApi.Application.csproj",
+        "projectName": "PersonalFinanceApi.Application",
+        "projectPath": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Application\\PersonalFinanceApi.Application.csproj",
+        "packagesPath": "C:\\Users\\28263\\.nuget\\packages\\",
+        "outputPath": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\28263\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Core\\PersonalFinanceApi.Core.csproj": {
+                "projectPath": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Core\\PersonalFinanceApi.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Core\\PersonalFinanceApi.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Core\\PersonalFinanceApi.Core.csproj",
+        "projectName": "PersonalFinanceApi.Core",
+        "projectPath": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Core\\PersonalFinanceApi.Core.csproj",
+        "packagesPath": "C:\\Users\\28263\\.nuget\\packages\\",
+        "outputPath": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\28263\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Furion.Extras.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[4.9.8.14, )"
+            },
+            "Furion.Extras.ObjectMapper.Mapster": {
+              "target": "Package",
+              "version": "[4.9.8.14, )"
+            },
+            "Furion.Pure": {
+              "target": "Package",
+              "version": "[4.9.8.14, )"
+            },
+            "SqlSugarCore": {
+              "target": "Package",
+              "version": "[5.1.4.211, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Web.Core\\PersonalFinanceApi.Web.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Web.Core\\PersonalFinanceApi.Web.Core.csproj",
+        "projectName": "PersonalFinanceApi.Web.Core",
+        "projectPath": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Web.Core\\PersonalFinanceApi.Web.Core.csproj",
+        "packagesPath": "C:\\Users\\28263\\.nuget\\packages\\",
+        "outputPath": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Web.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\28263\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Application\\PersonalFinanceApi.Application.csproj": {
+                "projectPath": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Application\\PersonalFinanceApi.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Web.Entry\\PersonalFinanceApi.Web.Entry.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Web.Entry\\PersonalFinanceApi.Web.Entry.csproj",
+        "projectName": "PersonalFinanceApi.Web.Entry",
+        "projectPath": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Web.Entry\\PersonalFinanceApi.Web.Entry.csproj",
+        "packagesPath": "C:\\Users\\28263\\.nuget\\packages\\",
+        "outputPath": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Web.Entry\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\28263\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Web.Core\\PersonalFinanceApi.Web.Core.csproj": {
+                "projectPath": "D:\\Manager\\PersonalFinanceApi\\PersonalFinanceApi.Web.Core\\PersonalFinanceApi.Web.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\PersonalFinanceApi.Web.Entry.props" />
+</Project>

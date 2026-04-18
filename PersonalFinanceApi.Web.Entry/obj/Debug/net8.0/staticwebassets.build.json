@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "s9okkZTWPMT9Oo7OnNaHv5TJjFecqln84xmHXrV5OIQ=",
+  "Source": "PersonalFinanceApi.Web.Entry",
+  "BasePath": "_content/PersonalFinanceApi.Web.Entry",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
